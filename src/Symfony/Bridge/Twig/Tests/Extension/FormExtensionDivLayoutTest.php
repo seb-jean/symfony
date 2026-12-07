@@ -21,6 +21,7 @@ use Symfony\Component\Form\FormRenderer;
 use Symfony\Component\Form\FormView;
 use Symfony\Component\Security\Csrf\CsrfTokenManager;
 use Twig\Environment;
+use Twig\Extra\Html\HtmlExtension;
 use Twig\Loader\ArrayLoader;
 use Twig\Loader\ChainLoader;
 use Twig\Loader\FilesystemLoader;
@@ -380,6 +381,76 @@ class FormExtensionDivLayoutTest extends AbstractDivLayoutTestCase
         $this->assertMatchesXpath($html, '/label[@for="name"][@class="my&class required"][.="[trans]Label in argument[/trans]"]');
     }
 
+    public function testWidgetAttributesBlockData()
+    {
+        $form = $this->factory->createNamed('name', 'Symfony\Component\Form\Extension\Core\Type\TextType', null, [
+            'disabled' => true,
+            'attr' => ['placeholder' => 'Placeholder', 'readonly' => true, 'hidden' => false, 'data-empty' => null, 'class' => 'foo'],
+        ]);
+
+        $this->assertSame([
+            'id' => 'name',
+            'name' => 'name',
+            'disabled' => 'disabled',
+            'required' => 'required',
+            'placeholder' => '[trans]Placeholder[/trans]',
+            'readonly' => 'readonly',
+            'data-empty' => '',
+            'class' => 'foo',
+        ], $this->renderBlockData($form->createView()));
+    }
+
+    public function testWidgetAttributesBlockDataTakePrecedenceOverAttr()
+    {
+        $form = $this->factory->createNamed('name', 'Symfony\Component\Form\Extension\Core\Type\TextType', null, [
+            'disabled' => true,
+            'attr' => ['id' => 'foo', 'name' => 'bar', 'disabled' => false, 'required' => false, 'class' => 'baz'],
+        ]);
+
+        $this->assertSame([
+            'id' => 'name',
+            'name' => 'name',
+            'disabled' => 'disabled',
+            'required' => 'required',
+            'class' => 'baz',
+        ], $this->renderBlockData($form->createView()));
+    }
+
+    public function testButtonAttributesBlockData()
+    {
+        $form = $this->factory->createNamed('name', 'Symfony\Component\Form\Extension\Core\Type\ButtonType', null, [
+            'disabled' => true,
+            'attr' => ['id' => 'foo', 'name' => 'bar', 'disabled' => false, 'class' => 'baz'],
+        ]);
+
+        $this->assertSame([
+            'id' => 'name',
+            'name' => 'name',
+            'disabled' => 'disabled',
+            'class' => 'baz',
+        ], $this->renderBlockData($form->createView()));
+    }
+
+    public function testWidgetContainerAttributesBlockData()
+    {
+        $form = $this->factory->createNamed('name', 'Symfony\Component\Form\Extension\Core\Type\FormType', null, [
+            'csrf_protection' => false,
+            'attr' => ['id' => 'foo', 'class' => 'baz'],
+        ]);
+
+        $this->assertSame(['id' => 'name', 'class' => 'baz'], $this->renderBlockData($form->createView()));
+    }
+
+    public function testWidgetContainerAttributesBlockDataWithoutId()
+    {
+        $form = $this->factory->createNamed('', 'Symfony\Component\Form\Extension\Core\Type\FormType', null, [
+            'csrf_protection' => false,
+            'attr' => ['class' => 'baz'],
+        ]);
+
+        $this->assertSame(['class' => 'baz'], $this->renderBlockData($form->createView()));
+    }
+
     protected function renderForm(FormView $view, array $vars = []): string
     {
         return $this->renderer->renderBlock($view, 'form', $vars);
@@ -434,6 +505,17 @@ class FormExtensionDivLayoutTest extends AbstractDivLayoutTestCase
         $this->renderer->setTheme($view, $themes, $useDefaultThemes);
     }
 
+    private function renderBlockData(FormView $view): array
+    {
+        if (!class_exists(HtmlExtension::class) || !\in_array('block_data', array_map(static fn ($function) => $function->getName(), (new HtmlExtension())->getFunctions()), true)) {
+            $this->markTestSkipped('The "block_data" Twig function of twig/html-extra is not available.');
+        }
+
+        $this->setTheme($view, ['theme_block_data.html.twig']);
+
+        return json_decode($this->renderWidget($view), true, flags: \JSON_THROW_ON_ERROR);
+    }
+
     protected function getTemplatePaths(): array
     {
         return [
@@ -444,10 +526,16 @@ class FormExtensionDivLayoutTest extends AbstractDivLayoutTestCase
 
     protected function getTwigExtensions(): array
     {
-        return [
+        $extensions = [
             new TranslationExtension(new StubTranslator()),
             new FormExtension(),
         ];
+
+        if (class_exists(HtmlExtension::class)) {
+            $extensions[] = new HtmlExtension();
+        }
+
+        return $extensions;
     }
 
     protected function getTwigGlobals(): array

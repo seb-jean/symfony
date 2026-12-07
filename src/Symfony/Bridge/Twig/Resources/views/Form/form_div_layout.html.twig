@@ -472,16 +472,40 @@
     {%- if disabled %} disabled="disabled"{% endif -%}
     {%- if required %} required="required"{% endif -%}
     {{ block('attributes') }}
+    {%- guard function block_export -%}
+        {%- do block_export({
+            id: id,
+            name: full_name,
+            ...(disabled ? {disabled: 'disabled'} : {}),
+            ...(required ? {required: 'required'} : {}),
+            ...block_data('attributes'),
+            id: id,
+            name: full_name,
+        }) -%}
+    {%- endguard -%}
 {%- endblock widget_attributes -%}
 
 {%- block widget_container_attributes -%}
     {%- if id is not empty %}id="{{ id }}"{% endif -%}
     {{ block('attributes') }}
+    {%- guard function block_export -%}
+        {%- do block_export(id is not empty ? {id: id, ...block_data('attributes'), id: id} : block_data('attributes')) -%}
+    {%- endguard -%}
 {%- endblock widget_container_attributes -%}
 
 {%- block button_attributes -%}
     id="{{ id }}" name="{{ full_name }}"{% if disabled %} disabled="disabled"{% endif -%}
     {{ block('attributes') }}
+    {%- guard function block_export -%}
+        {%- do block_export({
+            id: id,
+            name: full_name,
+            ...(disabled ? {disabled: 'disabled'} : {}),
+            ...block_data('attributes'),
+            id: id,
+            name: full_name,
+        }) -%}
+    {%- endguard -%}
 {%- endblock button_attributes -%}
 
 {% block attributes -%}
@@ -495,4 +519,12 @@
             {{- attrname }}="{{ attrvalue }}"
         {%- endif -%}
     {%- endfor -%}
+    {%- guard function block_export -%}
+        {%- do block_export(attr
+            |filter((attrvalue, attrname) => attrname in ['placeholder', 'title'] or attrvalue is not same as(false))
+            |map((attrvalue, attrname) => attrvalue is null ? '' : (attrname in ['placeholder', 'title']
+                ? (translation_domain is same as(false) ? attrvalue : attrvalue|trans(attr_translation_parameters, translation_domain))
+                : (attrvalue is same as(true) ? attrname : attrvalue)))
+        ) -%}
+    {%- endguard -%}
 {%- endblock attributes -%}

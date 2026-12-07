@@ -5,6 +5,7 @@ CHANGELOG
 ---
 
  * Add the `csrf_input_field()` function to render a hidden CSRF field without the Form component
+ * Export the attributes rendered by the `widget_attributes`, `widget_container_attributes`, `button_attributes` and `attributes` form theme blocks with the `block_export()` function of `twig/html-extra`, so that `block_data()` returns them as a mapping, for instance to pass them to a Twig component
 
 8.2
 ---
