@@ -90,6 +90,34 @@
                 <source>A password reset link has already been requested, please check your email or try again later.</source>
                 <target state="needs-review-translation">May hiniling nang link para i-reset ang password, mangyaring tingnan ang iyong email o subukang muli sa ibang pagkakataon.</target>
             </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">I-click ang link sa ibaba para pumili ng bagong password.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Mag-e-expire ang link na ito sa loob ng %count% minuto.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Mag-e-expire ang link na ito sa loob ng %count% minuto.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Mag-e-expire ang link na ito sa loob ng %count% oras.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Mag-e-expire ang link na ito sa loob ng %count% oras.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Kung hindi mo ito hiniling, maaari mong balewalain ang mensaheng ito.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">I-reset ang iyong password</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

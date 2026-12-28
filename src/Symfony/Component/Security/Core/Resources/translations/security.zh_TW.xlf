@@ -90,6 +90,34 @@
                 <source>A password reset link has already been requested, please check your email or try again later.</source>
                 <target state="needs-review-translation">已經要求過密碼重設連結，請檢查您的電子郵件或稍後再試。</target>
             </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">請點擊下方連結設定新密碼。</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">此連結將在 %count% 分鐘後過期。</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">此連結將在 %count% 分鐘後過期。</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">此連結將在 %count% 小時後過期。</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">此連結將在 %count% 小時後過期。</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">如果您沒有提出此請求，可以忽略此訊息。</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">重設密碼</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

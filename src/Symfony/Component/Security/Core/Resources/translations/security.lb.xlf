@@ -90,6 +90,34 @@
                 <source>A password reset link has already been requested, please check your email or try again later.</source>
                 <target state="needs-review-translation">E Link fir d'Passwuert zréckzesetze gouf schonn ugefrot, kuckt w.e.g. an Ären E-Mailen no oder probéiert et méi spéit nach emol.</target>
             </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">Klickt op de Link hei ënnen, fir en neit Passwuert auszewielen.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Dëse Link leeft an %count% Minutt of.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Dëse Link leeft an %count% Minutten of.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Dëse Link leeft an %count% Stonn of.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Dëse Link leeft an %count% Stonnen of.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Wann Dir dat net ugefrot hutt, kënnt Dir dëse Message ignoréieren.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">Passwuert zrécksetzen</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

@@ -90,6 +90,34 @@
                 <source>A password reset link has already been requested, please check your email or try again later.</source>
                 <target state="needs-review-translation">Ссылка для сброса пароля уже была запрошена, пожалуйста, проверьте почту или попробуйте позже.</target>
             </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">Перейдите по ссылке ниже, чтобы выбрать новый пароль.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Срок действия этой ссылки истечет через %count% минуту.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Срок действия этой ссылки истечет через %count% минуту.|Срок действия этой ссылки истечет через %count% минуты.|Срок действия этой ссылки истечет через %count% минут.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Срок действия этой ссылки истечет через %count% час.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Срок действия этой ссылки истечет через %count% час.|Срок действия этой ссылки истечет через %count% часа.|Срок действия этой ссылки истечет через %count% часов.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Если вы этого не запрашивали, вы можете проигнорировать это сообщение.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">Сбросить пароль</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

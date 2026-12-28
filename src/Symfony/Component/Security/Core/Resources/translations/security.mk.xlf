@@ -90,6 +90,34 @@
                 <source>A password reset link has already been requested, please check your email or try again later.</source>
                 <target state="needs-review-translation">Веќе е побарана врска за ресетирање на лозинката, ве молиме проверете ја вашата е-пошта или обидете се повторно подоцна.</target>
             </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">Кликнете на врската подолу за да изберете нова лозинка.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Оваа врска ќе истече за %count% минута.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Оваа врска ќе истече за %count% минута.|Оваа врска ќе истече за %count% минути.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Оваа врска ќе истече за %count% час.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Оваа врска ќе истече за %count% час.|Оваа врска ќе истече за %count% часа.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Ако не го побаравте ова, можете да ја игнорирате оваа порака.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">Ресетирајте ја лозинката</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

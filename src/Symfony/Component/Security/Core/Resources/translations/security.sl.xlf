@@ -90,6 +90,34 @@
                 <source>A password reset link has already been requested, please check your email or try again later.</source>
                 <target state="needs-review-translation">Povezava za ponastavitev gesla je že bila zahtevana, preverite svojo e-pošto ali poskusite znova pozneje.</target>
             </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">Kliknite spodnjo povezavo, da izberete novo geslo.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Ta povezava bo potekla čez %count% minuto.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Ta povezava bo potekla čez %count% minuto.|Ta povezava bo potekla čez %count% minuti.|Ta povezava bo potekla čez %count% minute.|Ta povezava bo potekla čez %count% minut.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Ta povezava bo potekla čez %count% uro.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Ta povezava bo potekla čez %count% uro.|Ta povezava bo potekla čez %count% uri.|Ta povezava bo potekla čez %count% ure.|Ta povezava bo potekla čez %count% ur.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Če tega niste zahtevali, lahko to sporočilo prezrete.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">Ponastavite geslo</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

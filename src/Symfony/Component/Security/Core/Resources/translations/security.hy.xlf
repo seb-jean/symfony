@@ -90,6 +90,34 @@
                 <source>A password reset link has already been requested, please check your email or try again later.</source>
                 <target state="needs-review-translation">Գաղտնաբառի վերականգնման հղում արդեն պահանջվել է, խնդրում ենք ստուգել Ձեր էլ. փոստը կամ փորձել մի փոքր ուշ։</target>
             </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">Սեղմեք ստորև բերված հղումը՝ նոր գաղտնաբառ ընտրելու համար։</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Այս հղման ժամկետը կլրանա %count% րոպեից։</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Այս հղման ժամկետը կլրանա %count% րոպեից։</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Այս հղման ժամկետը կլրանա %count% ժամից։</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Այս հղման ժամկետը կլրանա %count% ժամից։</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Եթե Դուք դա չեք պահանջել, կարող եք անտեսել այս հաղորդագրությունը։</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">Վերականգնել գաղտնաբառը</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

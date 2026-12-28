@@ -90,6 +90,34 @@
                 <source>A password reset link has already been requested, please check your email or try again later.</source>
                 <target state="needs-review-translation">پێشتر داوای بەستەری ڕێکخستنەوەی وشەی نهێنی کراوە، تکایە ئیمەیڵەکەت بپشکنە یان دواتر هەوڵ بدەرەوە.</target>
             </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">کرتە لە بەستەری خوارەوە بکە بۆ هەڵبژاردنی وشەیەکی نهێنی نوێ.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">ماوەی ئەم بەستەرە دوای %count% خولەک بەسەردەچێت.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">ماوەی ئەم بەستەرە دوای %count% خولەک بەسەردەچێت.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">ماوەی ئەم بەستەرە دوای %count% کاتژمێر بەسەردەچێت.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">ماوەی ئەم بەستەرە دوای %count% کاتژمێر بەسەردەچێت.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">ئەگەر تۆ داوای ئەمەت نەکردووە، دەتوانیت ئەم نامەیە پشتگوێ بخەیت.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">ڕێکخستنەوەی وشەی نهێنی</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

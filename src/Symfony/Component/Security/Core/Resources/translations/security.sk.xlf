@@ -90,6 +90,34 @@
                 <source>A password reset link has already been requested, please check your email or try again later.</source>
                 <target state="needs-review-translation">Odkaz na obnovenie hesla už bol vyžiadaný. Skontrolujte prosím svoj e-mail alebo to skúste znovu neskôr.</target>
             </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">Kliknite na odkaz nižšie a zvoľte si nové heslo.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Platnosť tohto odkazu skončí o %count% minútu.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Platnosť tohto odkazu skončí o %count% minútu.|Platnosť tohto odkazu skončí o %count% minúty.|Platnosť tohto odkazu skončí o %count% minút.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Platnosť tohto odkazu skončí o %count% hodinu.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Platnosť tohto odkazu skončí o %count% hodinu.|Platnosť tohto odkazu skončí o %count% hodiny.|Platnosť tohto odkazu skončí o %count% hodín.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Ak ste o to nežiadali, môžete túto správu ignorovať.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">Obnoviť heslo</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

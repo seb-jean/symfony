@@ -90,6 +90,34 @@
                 <source>A password reset link has already been requested, please check your email or try again later.</source>
                 <target state="needs-review-translation">Ein Link zum Zurücksetzen des Passworts wurde bereits angefordert, bitte prüfen Sie Ihre E-Mails oder versuchen Sie es später noch einmal.</target>
             </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">Klicken Sie auf den folgenden Link, um ein neues Passwort zu wählen.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Dieser Link läuft in %count% Minute ab.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Dieser Link läuft in %count% Minuten ab.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Dieser Link läuft in %count% Stunde ab.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Dieser Link läuft in %count% Stunden ab.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Wenn Sie dies nicht angefordert haben, können Sie diese Nachricht ignorieren.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">Passwort zurücksetzen</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>
