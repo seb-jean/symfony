@@ -78,6 +78,46 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Prea multe încercări eșuate de autentificare, vă rugăm să încercați din nou peste %minutes% minut.|Prea multe încercări eșuate de autentificare, vă rugăm să încercați din nou peste %minutes% minute.|Prea multe încercări eșuate de autentificare, vă rugăm să încercați din nou peste %minutes% de minute.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">Link de resetare a parolei invalid sau deja utilizat.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">Linkul de resetare a parolei a expirat.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">A fost deja solicitat un link de resetare a parolei, vă rugăm să verificați e-mailul sau să încercați mai târziu.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">Faceți clic pe linkul de mai jos pentru a alege o parolă nouă.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Acest link va expira peste %count% minut.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Acest link va expira peste %count% minut.|Acest link va expira peste %count% minute.|Acest link va expira peste %count% de minute.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Acest link va expira peste %count% oră.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Acest link va expira peste %count% oră.|Acest link va expira peste %count% ore.|Acest link va expira peste %count% de ore.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Dacă nu ați solicitat acest lucru, puteți ignora acest mesaj.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">Resetați parola</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

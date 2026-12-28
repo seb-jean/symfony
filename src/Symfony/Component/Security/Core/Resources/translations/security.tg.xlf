@@ -78,6 +78,46 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Кӯшишҳои ноками воридшавӣ аз ҳад зиёданд. Лутфан пас аз %minutes% дақиқа дубора кӯшиш кунед.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">Пайванди барқарорсозии парол нодуруст аст ё аллакай истифода шудааст.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">Мӯҳлати пайванди барқарорсозии парол гузаштааст.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Пайванди барқарорсозии парол аллакай дархост шудааст. Лутфан почтаи электронии худро тафтиш кунед ё баъдтар дубора кӯшиш кунед.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">Барои интихоби пароли нав пайванди зеринро пахш кунед.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Мӯҳлати ин пайванд пас аз %count% дақиқа мегузарад.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Мӯҳлати ин пайванд пас аз %count% дақиқа мегузарад.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Мӯҳлати ин пайванд пас аз %count% соат мегузарад.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Мӯҳлати ин пайванд пас аз %count% соат мегузарад.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Агар шумо инро дархост накарда бошед, метавонед ин паёмро нодида гиред.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">Барқарорсозии парол</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

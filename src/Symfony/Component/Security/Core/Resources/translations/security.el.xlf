@@ -78,6 +78,46 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Πολλές αποτυχημένες προσπάθειες σύνδεσης, δοκιμάστε ξανά σε %minutes% λεπτά.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">Μη έγκυρος ή ήδη χρησιμοποιημένος σύνδεσμος επαναφοράς κωδικού πρόσβασης.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">Ο σύνδεσμος επαναφοράς κωδικού πρόσβασης έχει λήξει.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Έχει ήδη ζητηθεί σύνδεσμος επαναφοράς κωδικού πρόσβασης, παρακαλούμε ελέγξτε το email σας ή ξαναδοκιμάστε αργότερα.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">Κάντε κλικ στον παρακάτω σύνδεσμο για να επιλέξετε νέο κωδικό πρόσβασης.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Αυτός ο σύνδεσμος θα λήξει σε %count% λεπτό.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Αυτός ο σύνδεσμος θα λήξει σε %count% λεπτά.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Αυτός ο σύνδεσμος θα λήξει σε %count% ώρα.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Αυτός ο σύνδεσμος θα λήξει σε %count% ώρες.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Αν δεν το ζητήσατε εσείς, μπορείτε να αγνοήσετε αυτό το μήνυμα.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">Επαναφορά κωδικού πρόσβασης</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

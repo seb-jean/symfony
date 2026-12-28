@@ -78,6 +78,46 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Çox sayda uğursuz giriş cəhdi, zəhmət olmasa %minutes% dəqiqə sonra yenidən cəhd edin.|Çox sayda uğursuz giriş cəhdi, zəhmət olmasa %minutes% dəqiqə sonra yenidən cəhd edin.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">Yanlış və ya artıq istifadə edilmiş parol sıfırlama keçidi.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">Parol sıfırlama keçidinin müddəti bitib.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Parol sıfırlama keçidi artıq tələb edilib, zəhmət olmasa e-poçtunuzu yoxlayın və ya daha sonra yenidən cəhd edin.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">Yeni parol seçmək üçün aşağıdakı keçidə klikləyin.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Bu keçidin müddəti %count% dəqiqə sonra bitəcək.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Bu keçidin müddəti %count% dəqiqə sonra bitəcək.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Bu keçidin müddəti %count% saat sonra bitəcək.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Bu keçidin müddəti %count% saat sonra bitəcək.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Bunu siz istəməmisinizsə, bu mesajı nəzərə almaya bilərsiniz.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">Parolunuzu sıfırlayın</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

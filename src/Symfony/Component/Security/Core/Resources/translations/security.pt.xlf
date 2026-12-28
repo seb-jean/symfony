@@ -78,6 +78,46 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Demasiadas tentativas de início de sessão falhadas. Por favor, tente novamente dentro de %minutes% minutos.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">Ligação de reposição da palavra-passe inválida ou já utilizada.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">A ligação de reposição da palavra-passe expirou.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Já foi pedida uma ligação de reposição da palavra-passe. Por favor, verifique o seu e-mail ou tente novamente mais tarde.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">Clique na ligação abaixo para escolher uma nova palavra-passe.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Esta ligação expira dentro de %count% minuto.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Esta ligação expira dentro de %count% minutos.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Esta ligação expira dentro de %count% hora.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Esta ligação expira dentro de %count% horas.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Se não fez este pedido, pode ignorar esta mensagem.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">Repor a palavra-passe</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

@@ -78,6 +78,46 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Saioa hasteko huts gehiegi egin dira, saiatu berriro %minutes% minutu geroago.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">Pasahitza berrezartzeko esteka baliogabea edo jada erabilia.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">Pasahitza berrezartzeko esteka iraungi da.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Pasahitza berrezartzeko esteka bat eskatu da dagoeneko, begiratu zure posta elektronikoa edo saiatu berriro geroago.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">Egin klik beheko estekan pasahitz berri bat aukeratzeko.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Esteka hau %count% minutu barru iraungiko da.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Esteka hau %count% minutu barru iraungiko da.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Esteka hau %count% ordu barru iraungiko da.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Esteka hau %count% ordu barru iraungiko da.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Eskatu ez baduzu, mezu hau alde batera utz dezakezu.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">Berrezarri zure pasahitza</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

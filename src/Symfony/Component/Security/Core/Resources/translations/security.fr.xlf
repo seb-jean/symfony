@@ -78,6 +78,46 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Trop de tentatives de connexion échouées, veuillez réessayer dans %minutes% minutes.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target>Lien de réinitialisation du mot de passe invalide ou déjà utilisé.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target>Le lien de réinitialisation du mot de passe a expiré.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target>Un lien de réinitialisation du mot de passe a déjà été demandé, veuillez consulter vos e-mails ou réessayer plus tard.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target>Cliquez sur le lien ci-dessous pour choisir un nouveau mot de passe.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target>Ce lien expirera dans %count% minute.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target>Ce lien expirera dans %count% minutes.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target>Ce lien expirera dans %count% heure.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target>Ce lien expirera dans %count% heures.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target>Si vous n'êtes pas à l'origine de cette demande, vous pouvez ignorer ce message.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target>Réinitialiser votre mot de passe</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

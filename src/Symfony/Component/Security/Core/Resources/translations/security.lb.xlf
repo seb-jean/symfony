@@ -78,6 +78,46 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Ze vill Feeler beim Umellen, versicht weg erëm an %minutes% Minutten.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">Ongëltegen oder scho benotzte Link fir d'Passwuert zréckzesetzen.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">De Link fir d'Passwuert zréckzesetzen ass ofgelaf.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">E Link fir d'Passwuert zréckzesetze gouf schonn ugefrot, kuckt w.e.g. an Ären E-Mailen no oder probéiert et méi spéit nach emol.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">Klickt op de Link hei ënnen, fir en neit Passwuert auszewielen.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Dëse Link leeft an %count% Minutt of.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Dëse Link leeft an %count% Minutten of.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Dëse Link leeft an %count% Stonn of.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Dëse Link leeft an %count% Stonnen of.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Wann Dir dat net ugefrot hutt, kënnt Dir dëse Message ignoréieren.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">Passwuert zrécksetzen</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

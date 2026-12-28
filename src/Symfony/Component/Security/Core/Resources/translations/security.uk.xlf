@@ -78,6 +78,46 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Забагато невдалих спроб входу, будь ласка, спробуйте ще раз через %minutes% хвилину.|Забагато невдалих спроб входу, будь ласка, спробуйте ще раз через %minutes% хвилини.|Забагато невдалих спроб входу, будь ласка, спробуйте ще раз через %minutes% хвилин.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">Посилання для скидання пароля недійсне або вже використане.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">Термін дії посилання для скидання пароля закінчився.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Посилання для скидання пароля вже було запитано. Будь ласка, перевірте електронну пошту або спробуйте пізніше.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">Перейдіть за посиланням нижче, щоб вибрати новий пароль.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Термін дії цього посилання закінчиться через %count% хвилину.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Термін дії цього посилання закінчиться через %count% хвилину.|Термін дії цього посилання закінчиться через %count% хвилини.|Термін дії цього посилання закінчиться через %count% хвилин.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Термін дії цього посилання закінчиться через %count% годину.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Термін дії цього посилання закінчиться через %count% годину.|Термін дії цього посилання закінчиться через %count% години.|Термін дії цього посилання закінчиться через %count% годин.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Якщо ви цього не запитували, ви можете проігнорувати це повідомлення.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">Скинути пароль</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

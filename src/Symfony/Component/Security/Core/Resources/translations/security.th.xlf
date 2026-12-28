@@ -78,6 +78,46 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>มีความพยายามเข้าสู่ระบบล้มเหลวมากเกินไป โปรดลองอีกครั้งใน %minutes% นาที</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">ลิงค์รีเซ็ตรหัสผ่านไม่ถูกต้องหรือถูกใช้งานไปแล้ว</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">ลิงค์รีเซ็ตรหัสผ่านหมดอายุไปแล้ว</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">มีการขอลิงค์รีเซ็ตรหัสผ่านไปแล้ว กรุณาตรวจสอบอีเมล์ของคุณหรือลองใหม่ภายหลัง</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">คลิกลิงค์ด้านล่างเพื่อเลือกรหัสผ่านใหม่</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">ลิงค์นี้จะหมดอายุในอีก %count% นาที</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">ลิงค์นี้จะหมดอายุในอีก %count% นาที</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">ลิงค์นี้จะหมดอายุในอีก %count% ชั่วโมง</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">ลิงค์นี้จะหมดอายุในอีก %count% ชั่วโมง</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">หากคุณไม่ได้ร้องขอ คุณสามารถเพิกเฉยต่อข้อความนี้ได้</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">รีเซ็ตรหัสผ่านของคุณ</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

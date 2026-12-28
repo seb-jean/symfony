@@ -78,6 +78,46 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Pārāk daudz neveiksmīgu autentifikācijas mēģinājumu, lūdzu, mēģiniet vēlreiz pēc %minutes% minūtēm.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">Paroles atiestatīšanas saite ir nederīga vai jau izmantota.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">Paroles atiestatīšanas saitei ir beidzies derīguma termiņš.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Paroles atiestatīšanas saite jau ir pieprasīta, lūdzu, pārbaudiet savu e-pastu vai mēģiniet vēlreiz vēlāk.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">Noklikšķiniet uz tālāk norādītās saites, lai izvēlētos jaunu paroli.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Šīs saites derīguma termiņš beigsies pēc %count% minūtes.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Šīs saites derīguma termiņš beigsies pēc %count% minūtēm.|Šīs saites derīguma termiņš beigsies pēc %count% minūtes.|Šīs saites derīguma termiņš beigsies pēc %count% minūtēm.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Šīs saites derīguma termiņš beigsies pēc %count% stundas.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Šīs saites derīguma termiņš beigsies pēc %count% stundām.|Šīs saites derīguma termiņš beigsies pēc %count% stundas.|Šīs saites derīguma termiņš beigsies pēc %count% stundām.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Ja jūs to nepieprasījāt, varat ignorēt šo ziņojumu.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">Atiestatīt paroli</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

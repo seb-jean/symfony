@@ -78,6 +78,46 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target state="needs-review-translation">Хэт олон бүтэлгүй нэвтрэх оролдлого, %minutes% минутын дараа дахин оролдоно уу.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">Буруу эсвэл аль хэдийн ашиглагдсан нууц үг сэргээх холбоос.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">Нууц үг сэргээх холбоосын хугацаа дууссан байна.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Нууц үг сэргээх холбоосыг аль хэдийн хүссэн байна, и-мэйлээ шалгана уу эсвэл түр хүлээгээд дахин оролдоно уу.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">Шинэ нууц үг сонгохын тулд доорх холбоос дээр дарна уу.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Энэ холбоосын хугацаа %count% минутын дараа дуусна.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Энэ холбоосын хугацаа %count% минутын дараа дуусна.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Энэ холбоосын хугацаа %count% цагийн дараа дуусна.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Энэ холбоосын хугацаа %count% цагийн дараа дуусна.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Хэрэв та үүнийг хүсээгүй бол энэ мессежийг үл тоомсорлож болно.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">Нууц үгээ сэргээх</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

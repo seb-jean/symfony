@@ -78,6 +78,46 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Previše neuspjelih pokušaja prijave, pokušajte ponovno za %minutes% minutu.|Previše neuspjelih pokušaja prijave, pokušajte ponovno za %minutes% minute.|Previše neuspjelih pokušaja prijave, pokušajte ponovno za %minutes% minuta.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">Poveznica za ponovno postavljanje lozinke nije ispravna ili je već iskorištena.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">Poveznica za ponovno postavljanje lozinke je istekla.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Poveznica za ponovno postavljanje lozinke već je zatražena, provjerite svoju e-poštu ili pokušajte ponovno kasnije.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>Click on the link below to choose a new password.</source>
+                <target state="needs-review-translation">Kliknite na poveznicu u nastavku kako biste odabrali novu lozinku.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Ova poveznica istječe za %count% minutu.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Ova poveznica istječe za %count% minutu.|Ova poveznica istječe za %count% minute.|Ova poveznica istječe za %count% minuta.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Ova poveznica istječe za %count% sat.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Ova poveznica istječe za %count% sat.|Ova poveznica istječe za %count% sata.|Ova poveznica istječe za %count% sati.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Ako ovo niste zatražili, možete zanemariti ovu poruku.</target>
+            </trans-unit>
+            <trans-unit id="30">
+                <source>Reset your password</source>
+                <target state="needs-review-translation">Ponovno postavite lozinku</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>
