@@ -78,6 +78,42 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Previše neuspješnih pokušaja prijave, pokušajte ponovo za %minutes% minutu.|Previše neuspješnih pokušaja prijave, pokušajte ponovo za %minutes% minute.|Previše neuspješnih pokušaja prijave, pokušajte ponovo za %minutes% minuta.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid email verification link.</source>
+                <target state="needs-review-translation">Link za potvrdu e-mail adrese je neispravan.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Email verification link has expired.</source>
+                <target state="needs-review-translation">Link za potvrdu e-mail adrese je istekao.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>Click on the link below to verify your email address.</source>
+                <target state="needs-review-translation">Kliknite na link ispod da biste potvrdili svoju e-mail adresu.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Ovaj link ističe za %count% minutu.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Ovaj link ističe za %count% minutu.|Ovaj link ističe za %count% minute.|Ovaj link ističe za %count% minuta.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Ovaj link ističe za %count% sat.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Ovaj link ističe za %count% sat.|Ovaj link ističe za %count% sata.|Ovaj link ističe za %count% sati.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Ako ovo niste zatražili, možete zanemariti ovu poruku.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>Verify your email address</source>
+                <target state="needs-review-translation">Potvrdite svoju e-mail adresu</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

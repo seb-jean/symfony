@@ -78,6 +78,42 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>For mange mislykkede påloggingsforsøk, prøv igjen om %minutes% minutter.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid email verification link.</source>
+                <target state="needs-review-translation">Ugyldig kobling for bekreftelse av e-postadresse.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Email verification link has expired.</source>
+                <target state="needs-review-translation">Koblingen for bekreftelse av e-postadresse har utløpt.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>Click on the link below to verify your email address.</source>
+                <target state="needs-review-translation">Klikk på koblingen nedenfor for å bekrefte e-postadressen din.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Denne koblingen utløper om %count% minutt.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Denne koblingen utløper om %count% minutter.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Denne koblingen utløper om %count% time.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Denne koblingen utløper om %count% timer.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Hvis du ikke har bedt om dette, kan du se bort fra denne meldingen.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>Verify your email address</source>
+                <target state="needs-review-translation">Bekreft e-postadressen din</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

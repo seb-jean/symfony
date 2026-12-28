@@ -78,6 +78,42 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Кӯшишҳои ноками воридшавӣ аз ҳад зиёданд. Лутфан пас аз %minutes% дақиқа дубора кӯшиш кунед.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid email verification link.</source>
+                <target state="needs-review-translation">Пайванди тасдиқи суроғаи почтаи электронӣ нодуруст аст.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Email verification link has expired.</source>
+                <target state="needs-review-translation">Мӯҳлати пайванди тасдиқи суроғаи почтаи электронӣ гузаштааст.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>Click on the link below to verify your email address.</source>
+                <target state="needs-review-translation">Барои тасдиқи суроғаи почтаи электронии худ пайванди зеринро пахш кунед.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Мӯҳлати ин пайванд пас аз %count% дақиқа мегузарад.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Мӯҳлати ин пайванд пас аз %count% дақиқа мегузарад.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Мӯҳлати ин пайванд пас аз %count% соат мегузарад.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Мӯҳлати ин пайванд пас аз %count% соат мегузарад.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Агар шумо инро дархост накарда бошед, метавонед ин паёмро нодида гиред.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>Verify your email address</source>
+                <target state="needs-review-translation">Тасдиқи суроғаи почтаи электронӣ</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>
