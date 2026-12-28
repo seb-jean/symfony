@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">စကားဝှက် ပြန်လည်သတ်မှတ်ရန် link သက်တမ်းကုန်လွန်သွားပါပြီ။</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">စကားဝှက် ပြန်လည်သတ်မှတ်ရန် link ကို တောင်းဆိုပြီးဖြစ်ပါသည်၊ ကျေးဇူးပြု၍ သင့်အီးမေးလ်ကို စစ်ဆေးပါ သို့မဟုတ် နောက်မှထပ်ကြိုးစားပါ။</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

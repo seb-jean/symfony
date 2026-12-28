@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">비밀번호 재설정 링크가 만료되었습니다.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">비밀번호 재설정 링크가 이미 요청되었습니다. 이메일을 확인하거나 나중에 다시 시도해 주세요.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

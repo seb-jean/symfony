@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">De Link fir d'Passwuert zréckzesetzen ass ofgelaf.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">E Link fir d'Passwuert zréckzesetze gouf schonn ugefrot, kuckt w.e.g. an Ären E-Mailen no oder probéiert et méi spéit nach emol.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

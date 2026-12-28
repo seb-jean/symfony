@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">Poveznica za ponovno postavljanje lozinke je istekla.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Poveznica za ponovno postavljanje lozinke već je zatražena, provjerite svoju e-poštu ili pokušajte ponovno kasnije.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

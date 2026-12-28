@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">انتهت صلاحية رابط إعادة تعيين كلمة المرور.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">تم بالفعل طلب رابط إعادة تعيين كلمة المرور، يرجى التحقق من بريدك الإلكتروني أو المحاولة مرة أخرى في وقت لاحق.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

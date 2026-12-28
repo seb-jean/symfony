@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">Paroles atiestatīšanas saitei ir beidzies derīguma termiņš.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Paroles atiestatīšanas saite jau ir pieprasīta, lūdzu, pārbaudiet savu e-pastu vai mēģiniet vēlreiz vēlāk.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

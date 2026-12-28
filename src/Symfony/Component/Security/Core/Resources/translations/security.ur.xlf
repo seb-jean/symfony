@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">پاس ورڈ ری سیٹ کرنے کے لنک کی میعاد ختم ہو گئی ہے۔</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">پاس ورڈ ری سیٹ کرنے کے لنک کی درخواست پہلے ہی کی جا چکی ہے، براہ کرم اپنا ای میل چیک کریں یا بعد میں دوبارہ کوشش کریں۔</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

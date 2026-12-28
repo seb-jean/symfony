@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">Lenka for å nullstille passordet er utgjengen.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Det er allereie bede om ei lenke for å nullstille passordet, sjekk e-posten din eller prøv igjen seinare.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

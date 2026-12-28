@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">Скончыўся тэрмін дзеяння спасылкі для скіду пароля.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Спасылка для скіду пароля ўжо была запытана, калі ласка, праверце электронную пошту або паспрабуйце пазней.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

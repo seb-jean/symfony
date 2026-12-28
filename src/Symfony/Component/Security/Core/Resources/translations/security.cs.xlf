@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">Platnost odkazu pro obnovení hesla vypršela.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Odkaz pro obnovení hesla již byl vyžádán. Zkontrolujte prosím svůj e-mail nebo to zkuste později.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

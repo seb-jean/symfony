@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">Linkul de resetare a parolei a expirat.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">A fost deja solicitat un link de resetare a parolei, vă rugăm să verificați e-mailul sau să încercați mai târziu.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

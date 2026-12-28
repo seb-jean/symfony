@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">Parooli lähtestamise link on aegunud.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Parooli lähtestamise linki on juba taotletud, palun kontrolli oma e-posti või proovi hiljem uuesti.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

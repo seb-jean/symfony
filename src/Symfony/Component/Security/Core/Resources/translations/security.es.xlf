@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">El enlace de restablecimiento de contraseña ha expirado.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Ya se ha solicitado un enlace de restablecimiento de contraseña, revise su correo electrónico o inténtelo de nuevo más tarde.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

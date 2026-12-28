@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">Die wagwoordherstelskakel het verval.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">'n Wagwoordherstelskakel is reeds aangevra, kyk asseblief in jou e-pos of probeer later weer.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">Линкът за нулиране на паролата е изтекъл.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Вече е заявен линк за нулиране на паролата, моля проверете имейла си или опитайте по-късно.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

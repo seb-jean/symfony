@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">ماوەی بەستەری ڕێکخستنەوەی وشەی نهێنی بەسەرچووە.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">پێشتر داوای بەستەری ڕێکخستنەوەی وشەی نهێنی کراوە، تکایە ئیمەیڵەکەت بپشکنە یان دواتر هەوڵ بدەرەوە.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

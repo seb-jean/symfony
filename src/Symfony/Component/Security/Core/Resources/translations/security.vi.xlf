@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">Liên kết đặt lại mật khẩu đã hết hạn.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Liên kết đặt lại mật khẩu đã được yêu cầu, vui lòng kiểm tra email của bạn hoặc thử lại sau.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

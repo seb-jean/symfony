@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">密碼重設連結已經過期。</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">已經要求過密碼重設連結，請檢查您的電子郵件或稍後再試。</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

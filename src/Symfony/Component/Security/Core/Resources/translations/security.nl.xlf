@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">De link om het wachtwoord opnieuw in te stellen is verlopen.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Er is al een link aangevraagd om het wachtwoord opnieuw in te stellen, controleer uw e-mail of probeer het later nogmaals.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">פג תוקפו של הקישור לאיפוס הסיסמה.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">כבר התבקש קישור לאיפוס סיסמה, אנא בדוק את הדואר האלקטרוני שלך או נסה שוב מאוחר יותר.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

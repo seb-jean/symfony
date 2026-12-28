@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">Գաղտնաբառի վերականգնման հղումը ժամկետանց է։</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Գաղտնաբառի վերականգնման հղում արդեն պահանջվել է, խնդրում ենք ստուգել Ձեր էլ. փոստը կամ փորձել մի փոքր ուշ։</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

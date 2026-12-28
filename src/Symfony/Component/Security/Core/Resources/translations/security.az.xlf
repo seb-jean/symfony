@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">Parol sıfırlama keçidinin müddəti bitib.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Parol sıfırlama keçidi artıq tələb edilib, zəhmət olmasa e-poçtunuzu yoxlayın və ya daha sonra yenidən cəhd edin.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

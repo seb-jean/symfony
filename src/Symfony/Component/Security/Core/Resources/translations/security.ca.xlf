@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">L'enllaç de restabliment de la contrasenya ha caducat.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Ja s'ha sol·licitat un enllaç de restabliment de la contrasenya, si us plau comproveu el vostre correu electrònic o torneu-ho a provar més tard.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">Врската за ресетирање на лозинката е истечена.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">Веќе е побарана врска за ресетирање на лозинката, ве молиме проверете ја вашата е-пошта или обидете се повторно подоцна.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

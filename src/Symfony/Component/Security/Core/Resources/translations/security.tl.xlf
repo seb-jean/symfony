@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">Nag-expire na ang link para i-reset ang password.</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">May hiniling nang link para i-reset ang password, mangyaring tingnan ang iyong email o subukang muli sa ibang pagkakataon.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

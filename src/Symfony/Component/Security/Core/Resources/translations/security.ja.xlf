@@ -86,6 +86,10 @@
                 <source>Password reset link has expired.</source>
                 <target state="needs-review-translation">パスワードリセットリンクの有効期限が切れています。</target>
             </trans-unit>
+            <trans-unit id="23">
+                <source>A password reset link has already been requested, please check your email or try again later.</source>
+                <target state="needs-review-translation">パスワードリセットリンクは既にリクエストされています。メールを確認するか、しばらくして再度お試しください。</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>
