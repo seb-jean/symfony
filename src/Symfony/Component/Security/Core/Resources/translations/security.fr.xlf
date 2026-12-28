@@ -88,7 +88,7 @@
             </trans-unit>
             <trans-unit id="23">
                 <source>A password reset link has already been requested, please check your email or try again later.</source>
-                <target state="needs-review-translation">Un lien de réinitialisation du mot de passe a déjà été demandé, veuillez consulter vos e-mails ou réessayer plus tard.</target>
+                <target>Un lien de réinitialisation du mot de passe a déjà été demandé, veuillez consulter vos e-mails ou réessayer plus tard.</target>
             </trans-unit>
             <trans-unit id="24">
                 <source>Click on the link below to choose a new password.</source>
