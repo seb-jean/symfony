@@ -78,6 +78,42 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Liian monta epäonnistunutta kirjautumisyritystä, yritä uudelleen %minutes% minuutin kuluttua.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid email verification link.</source>
+                <target state="needs-review-translation">Virheellinen sähköpostiosoitteen vahvistuslinkki.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Email verification link has expired.</source>
+                <target state="needs-review-translation">Sähköpostiosoitteen vahvistuslinkki on vanhentunut.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>Click on the link below to verify your email address.</source>
+                <target state="needs-review-translation">Vahvista sähköpostiosoitteesi napsauttamalla alla olevaa linkkiä.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Tämä linkki vanhenee %count% minuutin kuluttua.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Tämä linkki vanhenee %count% minuutin kuluttua.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Tämä linkki vanhenee %count% tunnin kuluttua.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Tämä linkki vanhenee %count% tunnin kuluttua.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Jos et pyytänyt tätä, voit jättää tämän viestin huomiotta.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>Verify your email address</source>
+                <target state="needs-review-translation">Vahvista sähköpostiosoitteesi</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

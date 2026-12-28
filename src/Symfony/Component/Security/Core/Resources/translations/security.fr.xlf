@@ -78,6 +78,42 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Trop de tentatives de connexion échouées, veuillez réessayer dans %minutes% minutes.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid email verification link.</source>
+                <target>Le lien de vérification de l'adresse e-mail est invalide.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Email verification link has expired.</source>
+                <target>Le lien de vérification de l'adresse e-mail a expiré.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>Click on the link below to verify your email address.</source>
+                <target>Cliquez sur le lien ci-dessous pour vérifier votre adresse e-mail.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>This link will expire in %count% minute.</source>
+                <target>Ce lien expirera dans %count% minute.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minutes.</source>
+                <target>Ce lien expirera dans %count% minutes.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% hour.</source>
+                <target>Ce lien expirera dans %count% heure.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hours.</source>
+                <target>Ce lien expirera dans %count% heures.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target>Si vous n'êtes pas à l'origine de cette demande, vous pouvez ignorer ce message.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>Verify your email address</source>
+                <target>Vérifier votre adresse e-mail</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

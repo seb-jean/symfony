@@ -78,6 +78,42 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Too many failed login attempts, please try again in %minutes% minutes.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid email verification link.</source>
+                <target>Invalid email verification link.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Email verification link has expired.</source>
+                <target>Email verification link has expired.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>Click on the link below to verify your email address.</source>
+                <target>Click on the link below to verify your email address.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>This link will expire in %count% minute.</source>
+                <target>This link will expire in %count% minute.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minutes.</source>
+                <target>This link will expire in %count% minutes.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% hour.</source>
+                <target>This link will expire in %count% hour.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hours.</source>
+                <target>This link will expire in %count% hours.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target>If you did not ask for it, you can ignore this message.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>Verify your email address</source>
+                <target>Verify your email address</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

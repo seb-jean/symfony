@@ -78,6 +78,42 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>יותר מדי ניסיונות כניסה כושלים, אנא נסה שוב בעוד %minutes% דקות.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid email verification link.</source>
+                <target state="needs-review-translation">הקישור לאימות כתובת המייל אינו חוקי.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Email verification link has expired.</source>
+                <target state="needs-review-translation">פג תוקפו של הקישור לאימות כתובת המייל.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>Click on the link below to verify your email address.</source>
+                <target state="needs-review-translation">לחץ על הקישור למטה כדי לאמת את כתובת המייל שלך.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">תוקפו של קישור זה יפוג בעוד דקה אחת.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">תוקפו של קישור זה יפוג בעוד %count% דקות.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">תוקפו של קישור זה יפוג בעוד שעה אחת.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">תוקפו של קישור זה יפוג בעוד %count% שעות.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">אם לא ביקשת זאת, תוכל להתעלם מהודעה זו.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>Verify your email address</source>
+                <target state="needs-review-translation">אימות כתובת המייל</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

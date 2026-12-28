@@ -78,6 +78,42 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>بہت زیادہ ناکام لاگ ان کوششیں، براہ کرم %minutes% منٹ میں دوبارہ کوشش کریں۔</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid email verification link.</source>
+                <target state="needs-review-translation">ای میل ایڈریس کی تصدیق کا لنک غلط ہے۔</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Email verification link has expired.</source>
+                <target state="needs-review-translation">ای میل ایڈریس کی تصدیق کے لنک کی میعاد ختم ہو گئی ہے۔</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>Click on the link below to verify your email address.</source>
+                <target state="needs-review-translation">اپنے ای میل ایڈریس کی تصدیق کرنے کے لیے نیچے دیے گئے لنک پر کلک کریں۔</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">اس لنک کی میعاد %count% منٹ میں ختم ہو جائے گی۔</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">اس لنک کی میعاد %count% منٹ میں ختم ہو جائے گی۔</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">اس لنک کی میعاد %count% گھنٹے میں ختم ہو جائے گی۔</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">اس لنک کی میعاد %count% گھنٹوں میں ختم ہو جائے گی۔</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">اگر آپ نے اس کی درخواست نہیں کی تو آپ اس پیغام کو نظر انداز کر سکتے ہیں۔</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>Verify your email address</source>
+                <target state="needs-review-translation">اپنے ای میل ایڈریس کی تصدیق کریں</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

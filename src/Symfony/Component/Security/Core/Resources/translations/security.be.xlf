@@ -78,6 +78,42 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Занадта вялікая колькасць няўдалых спробаў уваходу. Калі ласка, паспрабуйце зноў праз %minutes% хвіліну.|Занадта вялікая колькасць няўдалых спробаў уваходу. Калі ласка, паспрабуйце зноў праз %minutes% хвіліны.|Занадта вялікая колькасць няўдалых спробаў уваходу. Калі ласка, паспрабуйце зноў праз %minutes% хвілін.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid email verification link.</source>
+                <target state="needs-review-translation">Спасылка для пацвярджэння адраса электроннай пошты несапраўдная.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Email verification link has expired.</source>
+                <target state="needs-review-translation">Скончыўся тэрмін дзеяння спасылкі для пацвярджэння адраса электроннай пошты.</target>
+            </trans-unit>
+            <trans-unit id="23">
+                <source>Click on the link below to verify your email address.</source>
+                <target state="needs-review-translation">Перайдзіце па спасылцы ніжэй, каб пацвердзіць свой адрас электроннай пошты.</target>
+            </trans-unit>
+            <trans-unit id="24">
+                <source>This link will expire in %count% minute.</source>
+                <target state="needs-review-translation">Тэрмін дзеяння гэтай спасылкі скончыцца праз %count% хвіліну.</target>
+            </trans-unit>
+            <trans-unit id="25">
+                <source>This link will expire in %count% minutes.</source>
+                <target state="needs-review-translation">Тэрмін дзеяння гэтай спасылкі скончыцца праз %count% хвіліну.|Тэрмін дзеяння гэтай спасылкі скончыцца праз %count% хвіліны.|Тэрмін дзеяння гэтай спасылкі скончыцца праз %count% хвілін.</target>
+            </trans-unit>
+            <trans-unit id="26">
+                <source>This link will expire in %count% hour.</source>
+                <target state="needs-review-translation">Тэрмін дзеяння гэтай спасылкі скончыцца праз %count% гадзіну.</target>
+            </trans-unit>
+            <trans-unit id="27">
+                <source>This link will expire in %count% hours.</source>
+                <target state="needs-review-translation">Тэрмін дзеяння гэтай спасылкі скончыцца праз %count% гадзіну.|Тэрмін дзеяння гэтай спасылкі скончыцца праз %count% гадзіны.|Тэрмін дзеяння гэтай спасылкі скончыцца праз %count% гадзін.</target>
+            </trans-unit>
+            <trans-unit id="28">
+                <source>If you did not ask for it, you can ignore this message.</source>
+                <target state="needs-review-translation">Калі вы гэтага не запытвалі, вы можаце праігнараваць гэта паведамленне.</target>
+            </trans-unit>
+            <trans-unit id="29">
+                <source>Verify your email address</source>
+                <target state="needs-review-translation">Пацвердзіць адрас электроннай пошты</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>
