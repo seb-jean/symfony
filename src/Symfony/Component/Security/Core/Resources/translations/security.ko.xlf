@@ -78,6 +78,14 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>로그인 시도 실패 횟수가 너무 많습니다. %minutes%분 후에 다시 시도해 주세요.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">비밀번호 재설정 링크가 유효하지 않거나 이미 사용되었습니다.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">비밀번호 재설정 링크가 만료되었습니다.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

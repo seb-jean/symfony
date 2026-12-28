@@ -78,6 +78,14 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Te veel mislukte aanmeldpogings, probeer asseblief weer oor %minutes% minute.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">Ongeldige of reeds gebruikte wagwoordherstelskakel.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">Die wagwoordherstelskakel het verval.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

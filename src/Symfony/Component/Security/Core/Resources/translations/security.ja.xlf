@@ -78,6 +78,14 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>ログイン試行回数が多すぎます。%minutes%分後に再度お試しください。</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">パスワードリセットリンクは無効か、既に使用されています。</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">パスワードリセットリンクの有効期限が切れています。</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

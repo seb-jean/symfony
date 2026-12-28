@@ -78,6 +78,14 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Pārāk daudz neveiksmīgu autentifikācijas mēģinājumu, lūdzu, mēģiniet vēlreiz pēc %minutes% minūtēm.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">Paroles atiestatīšanas saite ir nederīga vai jau izmantota.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">Paroles atiestatīšanas saitei ir beidzies derīguma termiņš.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

@@ -78,6 +78,14 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Ze vill Feeler beim Umellen, versicht weg erëm an %minutes% Minutten.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">Ongëltegen oder scho benotzte Link fir d'Passwuert zréckzesetzen.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">De Link fir d'Passwuert zréckzesetzen ass ofgelaf.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

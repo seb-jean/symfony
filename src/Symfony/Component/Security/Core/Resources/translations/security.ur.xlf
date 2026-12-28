@@ -78,6 +78,14 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>بہت زیادہ ناکام لاگ ان کوششیں، براہ کرم %minutes% منٹ میں دوبارہ کوشش کریں۔</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">پاس ورڈ ری سیٹ کرنے کا لنک غلط ہے یا پہلے ہی استعمال ہو چکا ہے۔</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">پاس ورڈ ری سیٹ کرنے کے لنک کی میعاد ختم ہو گئی ہے۔</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

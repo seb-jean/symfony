@@ -78,6 +78,14 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target state="needs-review-translation">ⵉⴳⴳⵓⴷⵉ ⵓⵎⴹⴰⵏ ⵏ ⵉⵔⵉⵎⵏ ⵏ ⵓⴽⵛⵛⵓⵎ ⵓⵔ ⵉⵎⵓⵔⵙⵏ. ⴰⵔⵎ ⴷⴰⵖ ⴷⴼⴼⵉⵔ %minutes% ⵜⵓⵙⴷⵉⴷⵉⵏ.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">ⴰⵙⵖⵏ ⵏ ⵓⵙⵏⴼⵍ ⵏ ⵜⴳⵓⵔⵉ ⵏ ⵓⵣⵔⴰⵢ ⵓⵔ ⵉⵖⴷⵉ ⵏⵖ ⵉⵜⵜⵓⵙⵎⵔⵙ ⵢⴰⴷ.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">ⵉⴼⴼⵓⵖ ⵡⴰⴽⵓⴷ ⵏ ⵓⵙⵖⵏ ⵏ ⵓⵙⵏⴼⵍ ⵏ ⵜⴳⵓⵔⵉ ⵏ ⵓⵣⵔⴰⵢ.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

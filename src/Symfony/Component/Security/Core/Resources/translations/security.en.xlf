@@ -78,6 +78,14 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Too many failed login attempts, please try again in %minutes% minutes.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target>Invalid or already used password reset link.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target>Password reset link has expired.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

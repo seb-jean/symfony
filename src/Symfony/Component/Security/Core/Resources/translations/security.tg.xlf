@@ -78,6 +78,14 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Кӯшишҳои ноками воридшавӣ аз ҳад зиёданд. Лутфан пас аз %minutes% дақиқа дубора кӯшиш кунед.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">Пайванди барқарорсозии парол нодуруст аст ё аллакай истифода шудааст.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">Мӯҳлати пайванди барқарорсозии парол гузаштааст.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>

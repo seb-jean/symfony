@@ -78,6 +78,14 @@
                 <source>Too many failed login attempts, please try again in %minutes% minutes.</source>
                 <target>Muitas tentativas de login malsucedidas, por favor, tente novamente em %minutes% minutos.</target>
             </trans-unit>
+            <trans-unit id="21">
+                <source>Invalid or already used password reset link.</source>
+                <target state="needs-review-translation">Link de redefinição de senha inválido ou já utilizado.</target>
+            </trans-unit>
+            <trans-unit id="22">
+                <source>Password reset link has expired.</source>
+                <target state="needs-review-translation">O link de redefinição de senha expirou.</target>
+            </trans-unit>
         </body>
     </file>
 </xliff>
