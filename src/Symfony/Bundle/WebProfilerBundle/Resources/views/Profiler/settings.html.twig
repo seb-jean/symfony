@@ -279,10 +279,6 @@
                 ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'theme-dark' : 'theme-light')
                 : settingValue;
             document.body.classList.add(resolvedSettingValue);
-
-            if (resolvedSettingValue.startsWith('theme-')) {
-                document.body.style.colorScheme = resolvedSettingValue.endsWith('-light') ? 'light' : 'dark';
-            }
         });
     });
 
