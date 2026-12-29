@@ -418,6 +418,24 @@ class ProfilerControllerTest extends WebTestCase
         $this->assertEquals(200, $response->getStatusCode());
     }
 
+    #[DataProvider('provideProfileTypes')]
+    public function testSearchResultsLinkToTheOtherProfileType(string $type, string $currentLabel, string $otherLabel)
+    {
+        $kernel = new WebProfilerBundleKernel();
+        $client = new KernelBrowser($kernel);
+
+        $crawler = $client->request('GET', '/_profiler/empty/search/results?limit=10&type='.$type);
+
+        $this->assertSame([$currentLabel], $crawler->filter('nav.tab-navigation > a[aria-current="page"]')->extract(['_text']));
+        $this->assertSame([$otherLabel], $crawler->filter('nav.tab-navigation > a:not([aria-current])')->extract(['_text']));
+    }
+
+    public static function provideProfileTypes(): iterable
+    {
+        yield ['request', 'HTTP Requests', 'Console Commands'];
+        yield ['command', 'Console Commands', 'HTTP Requests'];
+    }
+
     public function testSearchActionWithProfilerDisabled()
     {
         $urlGenerator = $this->createStub(UrlGeneratorInterface::class);
