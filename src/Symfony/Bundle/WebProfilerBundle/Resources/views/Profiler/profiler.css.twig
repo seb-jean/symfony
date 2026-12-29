@@ -1906,25 +1906,25 @@ body.theme-dark #collector-content .sf-dump .trace li.selected {
         overflow-x: hidden;
         transition: flex-basis 200ms ease-out;
     }
-    #sidebar:hover, #sidebar.expanded {
+    #sidebar:hover, #sidebar:focus-within {
         flex-basis: 220px;
     }
 
     #sidebar-search {
         display: none;
     }
-    #sidebar:hover #sidebar-search.sf-toggle-visible, #sidebar.expanded #sidebar-search.sf-toggle-visible {
+    #sidebar:hover #sidebar-search.sf-toggle-visible, #sidebar:focus-within #sidebar-search.sf-toggle-visible {
         display: block;
     }
 
     #sidebar .module {
         display: none;
     }
-    #sidebar:hover .module, #sidebar.expanded .module {
+    #sidebar:hover .module, #sidebar:focus-within .module {
         display: block;
     }
 
-    #sidebar:not(:hover):not(.expanded) .label .count {
+    #sidebar:not(:hover):not(:focus-within) .label .count {
         border-radius: 50%;
         border: 1px solid #eee;
         height: 8px;
