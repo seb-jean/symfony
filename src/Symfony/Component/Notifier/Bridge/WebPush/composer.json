@@ -1,0 +1,31 @@
+{
+    "name": "symfony/web-push-notifier",
+    "type": "symfony-notifier-bridge",
+    "description": "Symfony Web Push Notifier Bridge",
+    "keywords": ["notifier", "push", "symfony", "vapid", "web-push"],
+    "homepage": "https://symfony.com",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Symfony Community",
+            "homepage": "https://symfony.com/contributors"
+        }
+    ],
+    "require": {
+        "php": ">=8.4.1",
+        "ext-openssl": "*",
+        "symfony/http-client": "^8.3",
+        "symfony/http-foundation": "^7.4|^8.0",
+        "symfony/notifier": "^8.3"
+    },
+    "require-dev": {
+        "symfony/clock": "^7.4|^8.0"
+    },
+    "autoload": {
+        "psr-4": { "Symfony\\Component\\Notifier\\Bridge\\WebPush\\": "" },
+        "exclude-from-classmap": [
+            "/Tests/"
+        ]
+    },
+    "minimum-stability": "dev"
+}

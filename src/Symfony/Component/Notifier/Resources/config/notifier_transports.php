@@ -129,6 +129,7 @@ return static function (ContainerConfigurator $container) {
         'twilio' => Bridge\Twilio\TwilioTransportFactory::class,
         'unifonic' => Bridge\Unifonic\UnifonicTransportFactory::class,
         'vonage' => Bridge\Vonage\VonageTransportFactory::class,
+        'web-push' => Bridge\WebPush\WebPushTransportFactory::class,
         'yunpian' => Bridge\Yunpian\YunpianTransportFactory::class,
     ];
 
