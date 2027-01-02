@@ -120,6 +120,7 @@ final class UnsupportedSchemeExceptionTest extends TestCase
             Bridge\Twitter\TwitterTransportFactory::class => false,
             Bridge\Unifonic\UnifonicTransportFactory::class => false,
             Bridge\Vonage\VonageTransportFactory::class => false,
+            Bridge\WebPush\WebPushTransportFactory::class => false,
             Bridge\WhatsApp\WhatsAppTransportFactory::class => false,
             Bridge\Yunpian\YunpianTransportFactory::class => false,
             Bridge\Zendesk\ZendeskTransportFactory::class => false,
@@ -274,6 +275,7 @@ final class UnsupportedSchemeExceptionTest extends TestCase
         yield ['zulip', 'symfony/zulip-notifier'];
         yield ['goip', 'symfony/go-ip-notifier'];
         yield ['gosms', 'symfony/go-sms-notifier'];
+        yield ['webpush', 'symfony/web-push-notifier'];
     }
 
     #[DataProvider('messageWhereSchemeIsNotPartOfSchemeToPackageMapProvider')]
