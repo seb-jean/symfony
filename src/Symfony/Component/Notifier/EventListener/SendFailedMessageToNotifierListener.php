@@ -12,8 +12,10 @@
 namespace Symfony\Component\Notifier\EventListener;
 
 use Symfony\Component\EventDispatcher\EventSubscriberInterface;
+use Symfony\Component\Messenger\Event\SendMessageToTransportsEvent;
 use Symfony\Component\Messenger\Event\WorkerMessageFailedEvent;
 use Symfony\Component\Messenger\Exception\HandlerFailedException;
+use Symfony\Component\Notifier\Messenger\FailureNotificationStamp;
 use Symfony\Component\Notifier\Notification\Notification;
 use Symfony\Component\Notifier\NotifierInterface;
 
@@ -24,6 +26,8 @@ use Symfony\Component\Notifier\NotifierInterface;
  */
 class SendFailedMessageToNotifierListener implements EventSubscriberInterface
 {
+    private bool $isNotifying = false;
+
     public function __construct(
         private NotifierInterface $notifier,
     ) {
@@ -32,6 +36,11 @@ class SendFailedMessageToNotifierListener implements EventSubscriberInterface
     public function onMessageFailed(WorkerMessageFailedEvent $event): void
     {
         if ($event->willRetry()) {
+            return;
+        }
+
+        // when a channel is down, notifying that its notifications fail would never end
+        if ($event->getEnvelope()->last(FailureNotificationStamp::class)) {
             return;
         }
 
@@ -46,13 +55,26 @@ class SendFailedMessageToNotifierListener implements EventSubscriberInterface
 
         $recipients = method_exists($this->notifier, 'getAdminRecipients') ? $this->notifier->getAdminRecipients() : [];
 
-        $this->notifier->send($notification, ...$recipients);
+        $this->isNotifying = true;
+        try {
+            $this->notifier->send($notification, ...$recipients);
+        } finally {
+            $this->isNotifying = false;
+        }
+    }
+
+    public function onSendMessageToTransports(SendMessageToTransportsEvent $event): void
+    {
+        if ($this->isNotifying) {
+            $event->setEnvelope($event->getEnvelope()->with(new FailureNotificationStamp()));
+        }
     }
 
     public static function getSubscribedEvents(): array
     {
         return [
             WorkerMessageFailedEvent::class => 'onMessageFailed',
+            SendMessageToTransportsEvent::class => 'onSendMessageToTransports',
         ];
     }
 }
