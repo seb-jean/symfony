@@ -18,6 +18,8 @@ use PhpParser\NodeVisitorAbstract;
 /**
  * Annotates method calls with a closure returning the expressions returned by the called methods.
  *
+ * The "name" and "value" properties are annotated with a closure returning the names or the values of the enum cases they can be read from.
+ *
  * The called methods are found using reflection, when the class of the object they are called on is known: "$this", "self", "static", typed parameters and properties, instantiations, enum cases and methods declaring their return type.
  * Resolving them is deferred until the returned values are actually needed.
  *
@@ -28,6 +30,7 @@ use PhpParser\NodeVisitorAbstract;
 final class CallResolver extends NodeVisitorAbstract
 {
     public const RETURNED_VALUES = 'returnedValues';
+    public const ENUM_VALUES = 'enumValues';
 
     private const RETURNED_EXPRESSIONS = 'returnedExpressions';
 
@@ -88,6 +91,9 @@ final class CallResolver extends NodeVisitorAbstract
         } elseif ($node instanceof Node\Expr\MethodCall || $node instanceof Node\Expr\NullsafeMethodCall || $node instanceof Node\Expr\StaticCall) {
             $class = end($this->classes) ?: null;
             $node->setAttribute(self::RETURNED_VALUES, fn (): array => $this->getReturnedValues($node, $class));
+        } elseif (($node instanceof Node\Expr\PropertyFetch || $node instanceof Node\Expr\NullsafePropertyFetch) && $node->name instanceof Node\Identifier && \in_array($property = $node->name->name, ['name', 'value'], true)) {
+            $class = end($this->classes) ?: null;
+            $node->setAttribute(self::ENUM_VALUES, fn (): array => $this->getEnumValues($node->var, $property, $class));
         }
 
         return null;
@@ -192,18 +198,9 @@ final class CallResolver extends NodeVisitorAbstract
 
         $classNames = [];
 
-        if ($node instanceof Node\Expr\ClassConstFetch && $node->name instanceof Node\Identifier) {
-            // enum cases
-            foreach ($this->getClassNames($node->class, $class) as $className) {
-                try {
-                    $value = (new \ReflectionClassConstant($className, $node->name->toString()))->getValue();
-                } catch (\ReflectionException) {
-                    continue;
-                }
-
-                if (\is_object($value)) {
-                    $classNames[] = $value::class;
-                }
+        if ($node instanceof Node\Expr\ClassConstFetch) {
+            foreach ($this->getEnumCases($node, $class) as $case) {
+                $classNames[] = $case::class;
             }
         } elseif ($node instanceof Node\Expr\MethodCall || $node instanceof Node\Expr\NullsafeMethodCall || $node instanceof Node\Expr\StaticCall) {
             foreach ($this->getMethods($node, $class) as $className => $method) {
@@ -249,5 +246,63 @@ final class CallResolver extends NodeVisitorAbstract
             'static' => [$static],
             default => $type->isBuiltin() ? [] : [$type->getName()],
         };
+    }
+
+    /**
+     * @param string|null $class The class the property is read from
+     *
+     * @return list<string>
+     */
+    private function getEnumValues(Node\Expr $enum, string $property, ?string $class): array
+    {
+        $values = [];
+
+        foreach ($this->getEnumCases($enum, $class) as $case) {
+            if ('name' === $property) {
+                $values[] = $case->name;
+            } elseif ($case instanceof \BackedEnum) {
+                $values[] = (string) $case->value;
+            }
+        }
+
+        return $values;
+    }
+
+    /**
+     * @return list<\UnitEnum> The enum cases the node may evaluate to
+     */
+    private function getEnumCases(Node $node, ?string $class): array
+    {
+        $cases = [];
+
+        if (!$node instanceof Node\Expr\ClassConstFetch) {
+            foreach ($this->getClassNames($node, $class) as $className) {
+                try {
+                    $cases[] = enum_exists($className) ? $className::cases() : [];
+                } catch (\Error) {
+                    // the class cannot be loaded, e.g. because its parent is missing
+                }
+            }
+
+            return array_merge(...$cases);
+        }
+
+        if (!$node->name instanceof Node\Identifier) {
+            return [];
+        }
+
+        foreach ($this->getClassNames($node->class, $class) as $className) {
+            try {
+                $case = (new \ReflectionClassConstant($className, $node->name->toString()))->getValue();
+            } catch (\ReflectionException) {
+                continue;
+            }
+
+            if ($case instanceof \UnitEnum) {
+                $cases[] = $case;
+            }
+        }
+
+        return $cases;
     }
 }
